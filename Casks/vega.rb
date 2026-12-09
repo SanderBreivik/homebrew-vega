@@ -7,7 +7,7 @@ cask "vega" do
   desc "Menu bar app that picks which browser opens your links"
   homepage "https://github.com/SanderBreivik/Vega"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Vega.app"
 
