@@ -13,9 +13,8 @@ cask "vega" do
 
   # Vega is ad-hoc signed and not notarized, so remove the quarantine flag that would
   # otherwise make Gatekeeper block the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Vega.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Vega.app"]
   end
 
   zap trash: "~/Library/Preferences/app.vega.Vega.plist"
