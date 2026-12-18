@@ -11,5 +11,7 @@ cask "vega" do
 
   app "Vega.app"
 
+  uninstall quit: "app.vega.Vega"
+
   zap trash: "~/Library/Preferences/app.vega.Vega.plist"
 end
