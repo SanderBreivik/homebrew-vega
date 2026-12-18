@@ -1,6 +1,6 @@
 cask "vega" do
-  version "1.2.0"
-  sha256 "cb71ea45d445db75b5f80f6156a5a6c41f6027791e983c85152ed87f9b92be82"
+  version "1.3.0"
+  sha256 "6bf8cd3b26335a98b8dd2c08a20c51bac70f21a682ce5a78c964594179b9b18d"
 
   url "https://github.com/SanderBreivik/Vega/releases/download/v#{version}/Vega-#{version}.zip"
   name "Vega"
